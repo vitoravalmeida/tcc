@@ -1,0 +1,1 @@
+export type CampaignOrder = | "default" | "alphabetical" | "participants";
