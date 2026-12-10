@@ -1,0 +1,17 @@
+
+services:
+  postgres:
+    image: postgres:17
+    container_name: campus-verde-postgres
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: campusverde
+      POSTGRES_PASSWORD: campusverde123
+      POSTGRES_DB: campusverde
+    ports:
+      - "5433:5432"
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+
+volumes:
+  postgres_data:
